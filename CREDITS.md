@@ -17,3 +17,7 @@ Russian UI Translation for https://violetproject.net
 ## isoginyu
 
 Italian UI Translation for https://violetproject.net
+
+## Jackzz63
+
+Chinese UI Translation for https://violetproject.net
