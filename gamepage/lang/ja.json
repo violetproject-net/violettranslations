@@ -156,7 +156,7 @@
     "saves.delete": "削除",
     "saves.deleteConfirm": "確定",
     "saves.uploaded": "セーブファイル{n}をアップロードしました。",
-    "saves.notfound": "セーブデータが存在しません",
+    "saves.notFound": "セーブデータが存在しません",
     "saves.exception": "予期せぬエラーが発生しました、エラーの詳細はF12キーで確認してください！",
     "saves.unknownError": "予期せぬエラーが発生しました",
     "saves.syncNote1": "1～3のセーブデータのみがクラウドと同期されます。",

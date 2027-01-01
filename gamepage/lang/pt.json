@@ -157,7 +157,7 @@
     "saves.delete": "Excluir",
     "saves.deleteConfirm": "Confirmar",
     "saves.uploaded": "Save {n} enviado.",
-    "saves.notfound": "Save não existe",
+    "saves.notFound": "Save não existe",
     "saves.exception": "Ocorreu um erro inesperado, verifique o console no F12 para mais detalhes!",
     "saves.unknownError": "Ocorreu um erro desconhecido",
     "saves.syncNote1": "Apenas os saves 1 a 3 são sincronizados na nuvem",

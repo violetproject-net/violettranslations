@@ -173,7 +173,7 @@
     "saves.delete": "删除",
     "saves.deleteConfirm": "确认删除",
     "saves.uploaded": "已上传至{n}号存档。",
-    "saves.notfound": "存档不存在",
+    "saves.notFound": "存档不存在",
     "saves.exception": "出现意外错误，请按F12打开开发者工具，在控制台查看错误详情！",
     "saves.unknownError": "出现未知错误",
     "saves.syncNote1": "仅1-3号存档与云端同步。",

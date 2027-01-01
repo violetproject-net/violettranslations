@@ -242,7 +242,7 @@
     "rules.6": "Si ves a alguien romper esas reglas, repórtalo mediante el juego y/o mediante el canal de mod-concerns en el servidor de discord Violetproject.",
     "saves.delete": "Borrar",
     "saves.deleteConfirm": "Confirmar",
-    "saves.notfound": "El archivo de guardado no existe",
+    "saves.notFound": "El archivo de guardado no existe",
     "saves.exception": "Ha ocurrido un error inesperado, revisa la consola en F12 para obtener más detalles del error!",
     "saves.unknownError": "Ha ocurrido un error desconocido",
     "saves.syncNote1": "Sólo los slots 1-3 están sincronizados con la nube",

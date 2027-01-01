@@ -157,7 +157,7 @@
     "saves.delete": "Elimina",
     "saves.deleteConfirm": "Conferma",
     "saves.uploaded": "Salvataggio {n} caricato.",
-    "saves.notfound": "Il file di salvataggio non esiste",
+    "saves.notFound": "Il file di salvataggio non esiste",
     "saves.exception": "Si è verificato un errore, controlla la console premendo F12 per i dettagli sull'errore!",
     "saves.unknownError": "Si è verificato un errore",
     "saves.syncNote1": "Solo i salvataggi da 1 a 3 vengono sincronizzati con il cloud",
